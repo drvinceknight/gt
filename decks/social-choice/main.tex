@@ -29,40 +29,12 @@
 
 \begin{center}
 \begin{minipage}{0.86\linewidth}
-{\LARGE Vote at \textbf{stablevoting.org}: rank every topic, best first.}
+{\LARGE Vote at \textbf{stablevoting.org}: rank every topic, starting with the
+one you most want to revise.}
 \end{minipage}
 \end{center}
 
 \vspace*{\fill}
-
-\newpage
-\slidehead{What the machine said}
-\notesref{17.2.5}{Social Choice: Definition: Condorcet's Method}
-
-\vspace{0.5cm}
-
-{\large The ranking stablevoting.org gives for every topic:}
-
-\vspace{0.4cm}
-
-\hspace{0.6cm}
-\begin{minipage}{0.6\linewidth}
-{\large
-\makebox[1cm][l]{1st}\blank[9]\\[0.5em]
-\makebox[1cm][l]{2nd}\blank[9]\\[0.5em]
-\makebox[1cm][l]{3rd}\blank[9]\\[0.5em]
-\makebox[1cm][l]{4th}\blank[9]\\[0.5em]
-\makebox[1cm][l]{5th}\blank[9]}
-\end{minipage}
-
-\vspace{0.7cm}
-
-{\large We are revising: \blank[8]}
-
-\vspace{0.6cm}
-
-{\large\color{inkgrey} Now take the top three, and count them three ways by
-hand.}
 
 \newpage
 \slidehead{The ballots}
@@ -79,17 +51,20 @@ hand.}
   \foreach \lab/\col in {Ranking/0, Hands up/7.4}{%
     \node[anchor=west, text=inkgrey] at (\col,0) {\lab};}
   \draw[inkfaint, line width=0.7pt] (0,-0.36) -- (11.6,-0.36);
-  \foreach \ranking [count=\row] in {%
-      A \succ B \succ C, A \succ C \succ B, B \succ A \succ C,
-      B \succ C \succ A, C \succ A \succ B, C \succ B \succ A}{%
+  % The answer build fills in the nine students of Question 1 on the topic page,
+  % so the working on the next slide can be followed through.
+  \foreach \ranking/\votes [count=\row] in {%
+      A \succ B \succ C/4, A \succ C \succ B/0, B \succ A \succ C/0,
+      B \succ C \succ A/3, C \succ A \succ B/0, C \succ B \succ A/2}{%
     \node[anchor=west, font=\Large] at (0,-1.08*\row) {\(\ranking\)};
-    \node[anchor=west] at (7.4,-1.08*\row) {\blank[2.4]};}
+    \node[anchor=west] at (7.4,-1.08*\row) {\answerblank[2.4]{\(\votes\)}};}
 \end{tikzpicture}
 
 \vspace{0.3cm}
 
 {\small\color{inkgrey} Borda points for three topics: \(2\) for a first place,
-\(1\) for a second, \(0\) for a third.}
+\(1\) for a second, \(0\) for a third.\onlyanswer{ The answers use the nine
+students of Question 1.}}
 \newpage
 \slidehead{Three ways to count the same ballots}
 \notesref{17.2.3, 17.2.5, 17.2.6}{Social Choice: Simple Majority, Condorcet's Method,
@@ -103,12 +78,12 @@ hand.}
 
 \vspace{0.6em}
 
-{\large \(A\) \blank[1.6] \\[0.7em] \(B\) \blank[1.6] \\[0.7em]
-\(C\) \blank[1.6]}
+{\large \(A\) \answerblank[1.6]{\(4\)} \\[0.7em] \(B\) \answerblank[1.6]{\(3\)}
+\\[0.7em] \(C\) \answerblank[1.6]{\(2\)}}
 
 \vspace{0.9em}
 
-{\large Winner \blank[2.4]}
+{\large Winner \answerblank[2.4]{\(A\)}}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.30\linewidth}
@@ -117,12 +92,15 @@ hand.}
 
 \vspace{0.6em}
 
-{\large \(A\) \blank[1.6] \\[0.7em] \(B\) \blank[1.6] \\[0.7em]
-\(C\) \blank[1.6]}
+{\small\color{inkgrey} \(2 \times\) first places \(+\; 1 \times\) second
+places}\\[0.4em]
+{\large \(A\) \answerblank[4.6]{\(2 \times 4 + 1 \times 0 = 8\)} \\[0.7em]
+\(B\) \answerblank[4.6]{\(2 \times 3 + 1 \times 6 = 12\)} \\[0.7em]
+\(C\) \answerblank[4.6]{\(2 \times 2 + 1 \times 3 = 7\)}}
 
 \vspace{0.9em}
 
-{\large Winner \blank[2.4]}
+{\large Winner \answerblank[2.4]{\(B\)}}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.34\linewidth}
@@ -143,11 +121,15 @@ hand.}
         \draw[inkfaint, line width=0.7pt, fill=white]
           (\j*1.7,-\i*1.1) rectangle (\j*1.7+1.7,-\i*1.1-1.1);
       \fi}}
+  % Row beats column, for the nine students of Question 1.
+  \onlyanswer{%
+    \foreach \i/\j/\count in {0/1/4, 0/2/4, 1/0/5, 1/2/7, 2/0/5, 2/1/2}{%
+      \node[text=inkanswer] at (\j*1.7+0.85,-\i*1.1-0.55) {\(\count\)};}}
 \end{tikzpicture}
 
 \vspace{0.9em}
 
-{\large Condorcet winner \blank[2.4]}
+{\large Condorcet winner \answerblank[2.4]{\(B\)}}
 \end{minipage}
 
 \newpage
@@ -172,6 +154,29 @@ when there is one.}
 
 {\large Borda uses \answerrule[6cm]{the whole ranking}, so a topic that is
 everybody's second choice can beat one that half the room ranks last.}
+
+\newpage
+\slidehead{What makes a good way to vote?}
+\notesref{17.2.4}{Social Choice: Theorem: Arrow's Impossibility Theorem}
+
+\vspace{0.4cm}
+
+{\Large Suggest a property that any fair way of turning everyone's rankings into
+one ranking should have.}
+
+\vspace{0.5cm}
+
+\begin{center}
+\answerspace{22.6}{7.2}{%
+  \textbf{Unrestricted domain:} every possible set of rankings is allowed.\\[0.4em]
+  \textbf{Pareto efficiency:} if everyone prefers \(x\) to \(y\), so does the
+  group.\\[0.4em]
+  \textbf{Independence of irrelevant alternatives:} the group's ranking of \(x\)
+  and \(y\) depends only on how people rank \(x\) against \(y\).\\[0.4em]
+  \textbf{Non-dictatorship:} nobody's ranking is always the group's
+  ranking.\\[0.8em]
+  Arrow: with three or more topics, no method has all four.}
+\end{center}
 
 \newpage
 \slidehead{The same thing, as an exam answer}

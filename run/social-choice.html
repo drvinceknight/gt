@@ -81,13 +81,14 @@ sets the reading for the next class. A "While you play" slide carries the rules:
 leave it up while the room plays.</p>
 <p>Before the class, create a poll on <a href="https://stablevoting.org">https://stablevoting.org</a> with every topic
 in the course, and put its link on the screen. Students vote there on their
-phones, ranking every topic. The site's winner is the topic we revise, and its
-ranking goes on slide 3.</p>
+phones, ranking every topic. The site's winner is the topic we revise.</p>
 <p>To keep the mathematics small, take the site's top three topics as <span class="arithmatex">\(A\)</span>, <span class="arithmatex">\(B\)</span>
 and <span class="arithmatex">\(C\)</span>. Ask for a show of hands for each of the six ways of ordering those
-three, and write the counts into the ballot table on slide 4. Then count them
-three ways by hand on slide 5: first choices, Borda and head to head. Ask
-whether the three counts agree with each other and with the site.</p>
+three, and write the counts into the ballot table on slide 3. Then count them
+three ways by hand on slide 4: first choices, Borda and head to head. Ask
+whether the three counts agree with each other and with the site. Slide 6 asks
+the room for properties a good way of voting should have, which leads into
+Arrow's impossibility theorem.</p>
 <h2 id="discussion-20-minutes">Discussion (20 minutes)</h2>
 <p>Work through the Social Choice chapter.</p>
 <p>Discussion Point: <strong>After the definition of Majority rule ask how these apply to
@@ -100,15 +101,19 @@ page</a>: five questions on the screen, answered by a
 show of hands. It takes five minutes and tells us both what landed.</p>
 <h2 id="answers-for-the-deck">Answers for the deck</h2>
 <p>Every page of the deck with its boxes completed is at the foot of this page.
-The ballots, the three counts and what stablevoting.org returned are the
-class's own vote, so those boxes stay empty there.</p>
-<p>The topics come from the class. These are the answers for the example on the
-exam page: nine students rank three topics, with four saying
-<span class="arithmatex">\(A \succ B \succ C\)</span>, three saying <span class="arithmatex">\(B \succ C \succ A\)</span> and two saying
-<span class="arithmatex">\(C \succ B \succ A\)</span>.</p>
+The pages below fill the ballots and the three counts with the example from
+Question 1 on the exam page, so the Borda arithmetic is written out in full
+(<span class="arithmatex">\(2 \times\)</span> first places <span class="arithmatex">\(+\; 1 \times\)</span> second places). The room's own
+counts replace these in class. In the example, nine students rank three
+topics: four say <span class="arithmatex">\(A \succ B \succ C\)</span>, three say <span class="arithmatex">\(B \succ C \succ A\)</span> and two
+say <span class="arithmatex">\(C \succ B \succ A\)</span>.</p>
 <p><strong>First choices.</strong> <span class="arithmatex">\(A\)</span> has 4, <span class="arithmatex">\(B\)</span> has 3, <span class="arithmatex">\(C\)</span> has 2, so <span class="arithmatex">\(A\)</span> wins.</p>
-<p><strong>Borda</strong>, with 2 points for a first place, 1 for a second and 0 for a third:
-<span class="arithmatex">\(A\)</span> scores 8, <span class="arithmatex">\(B\)</span> scores 12 and <span class="arithmatex">\(C\)</span> scores 7, so <span class="arithmatex">\(B\)</span> wins.</p>
+<p><strong>Borda</strong>, with 2 points for a first place, 1 for a second and 0 for a third,
+so a topic scores <span class="arithmatex">\(2 \times\)</span> its first places <span class="arithmatex">\(+\; 1 \times\)</span> its second
+places. <span class="arithmatex">\(A\)</span> is first on 4 ballots and second on none: <span class="arithmatex">\(2 \times 4 + 1 \times
+0 = 8\)</span>. <span class="arithmatex">\(B\)</span> is first on 3 and second on <span class="arithmatex">\(4 + 2 = 6\)</span>: <span class="arithmatex">\(2 \times 3 + 1 \times
+6 = 12\)</span>. <span class="arithmatex">\(C\)</span> is first on 2 and second on 3: <span class="arithmatex">\(2 \times 2 + 1 \times 3 = 7\)</span>.
+So <span class="arithmatex">\(B\)</span> wins.</p>
 <p><strong>Head to head.</strong> <span class="arithmatex">\(B\)</span> beats <span class="arithmatex">\(A\)</span> by 5 to 4, <span class="arithmatex">\(C\)</span> beats <span class="arithmatex">\(A\)</span> by 5 to 4, and
 <span class="arithmatex">\(B\)</span> beats <span class="arithmatex">\(C\)</span> by 7 to 2. So <span class="arithmatex">\(B\)</span> beats everyone and is the Condorcet
 winner. On the deck these go into a grid where each cell counts how many rank
@@ -119,6 +124,14 @@ ballot and throws the rest away, so it cannot see that <span class="arithmatex">
 of the nine students. Borda and the head-to-head comparisons both use the whole
 ranking, and both pick <span class="arithmatex">\(B\)</span>, the topic that no group actively dislikes. That is
 the argument for recommending one of those two for the class vote.</p>
+<p><strong>What makes a good way to vote.</strong> The four properties in Arrow's theorem are
+unrestricted domain (every set of rankings is allowed), Pareto efficiency (if
+everyone prefers <span class="arithmatex">\(x\)</span> to <span class="arithmatex">\(y\)</span>, so does the group), independence of
+irrelevant alternatives (the group's ranking of <span class="arithmatex">\(x\)</span> and <span class="arithmatex">\(y\)</span> depends only on
+how people rank <span class="arithmatex">\(x\)</span> against <span class="arithmatex">\(y\)</span>) and non-dictatorship. The room will
+suggest others, such as anonymity or majority rule between two topics; steer
+towards these four, then state the theorem: with three or more topics, no
+method has all of them.</p>
 <h2 id="from-the-activity-to-the-exam-answer">From the activity to the exam answer</h2>
 <p>The activity above is written up as a marked exam question: <strong>Question 1 (the in-class activity)</strong> on the <a href="../topics/social-choice.html">Social Choice</a> page, with a full worked solution. Closing the loop here is the step that helps students who find exams hard: work through that question together, or set it as the immediate follow-up, so they see the game they just played turned into a full-mark answer.</p>
 
