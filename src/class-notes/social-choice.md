@@ -21,14 +21,15 @@ leave it up while the room plays.
 
 Before the class, create a poll on <https://stablevoting.org> with every topic
 in the course, and put its link on the screen. Students vote there on their
-phones, ranking every topic. The site's winner is the topic we revise, and its
-ranking goes on slide 3.
+phones, ranking every topic. The site's winner is the topic we revise.
 
 To keep the mathematics small, take the site's top three topics as \(A\), \(B\)
 and \(C\). Ask for a show of hands for each of the six ways of ordering those
-three, and write the counts into the ballot table on slide 4. Then count them
-three ways by hand on slide 5: first choices, Borda and head to head. Ask
-whether the three counts agree with each other and with the site.
+three, and write the counts into the ballot table on slide 3. Then count them
+three ways by hand on slide 4: first choices, Borda and head to head. Ask
+whether the three counts agree with each other and with the site. Slide 6 asks
+the room for properties a good way of voting should have, which leads into
+Arrow's impossibility theorem.
 
 ## Discussion (20 minutes)
 
@@ -48,18 +49,21 @@ show of hands. It takes five minutes and tells us both what landed.
 ## Answers for the deck
 
 Every page of the deck with its boxes completed is at the foot of this page.
-The ballots, the three counts and what stablevoting.org returned are the
-class's own vote, so those boxes stay empty there.
-
-The topics come from the class. These are the answers for the example on the
-exam page: nine students rank three topics, with four saying
-\(A \succ B \succ C\), three saying \(B \succ C \succ A\) and two saying
-\(C \succ B \succ A\).
+The pages below fill the ballots and the three counts with the example from
+Question 1 on the exam page, so the Borda arithmetic is written out in full
+(\(2 \times\) first places \(+\; 1 \times\) second places). The room's own
+counts replace these in class. In the example, nine students rank three
+topics: four say \(A \succ B \succ C\), three say \(B \succ C \succ A\) and two
+say \(C \succ B \succ A\).
 
 **First choices.** \(A\) has 4, \(B\) has 3, \(C\) has 2, so \(A\) wins.
 
-**Borda**, with 2 points for a first place, 1 for a second and 0 for a third:
-\(A\) scores 8, \(B\) scores 12 and \(C\) scores 7, so \(B\) wins.
+**Borda**, with 2 points for a first place, 1 for a second and 0 for a third,
+so a topic scores \(2 \times\) its first places \(+\; 1 \times\) its second
+places. \(A\) is first on 4 ballots and second on none: \(2 \times 4 + 1 \times
+0 = 8\). \(B\) is first on 3 and second on \(4 + 2 = 6\): \(2 \times 3 + 1 \times
+6 = 12\). \(C\) is first on 2 and second on 3: \(2 \times 2 + 1 \times 3 = 7\).
+So \(B\) wins.
 
 **Head to head.** \(B\) beats \(A\) by 5 to 4, \(C\) beats \(A\) by 5 to 4, and
 \(B\) beats \(C\) by 7 to 2. So \(B\) beats everyone and is the Condorcet
@@ -72,6 +76,15 @@ ballot and throws the rest away, so it cannot see that \(A\) is *last* for five
 of the nine students. Borda and the head-to-head comparisons both use the whole
 ranking, and both pick \(B\), the topic that no group actively dislikes. That is
 the argument for recommending one of those two for the class vote.
+
+**What makes a good way to vote.** The four properties in Arrow's theorem are
+unrestricted domain (every set of rankings is allowed), Pareto efficiency (if
+everyone prefers \(x\) to \(y\), so does the group), independence of
+irrelevant alternatives (the group's ranking of \(x\) and \(y\) depends only on
+how people rank \(x\) against \(y\)) and non-dictatorship. The room will
+suggest others, such as anonymity or majority rule between two topics; steer
+towards these four, then state the theorem: with three or more topics, no
+method has all of them.
 
 ## From the activity to the exam answer
 
