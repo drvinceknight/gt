@@ -11,15 +11,19 @@ team produces one thing together, the parts reinforce each other, and we have to
 split the proceeds fairly when the parts did not contribute equally.
 
 **The deck.** There is a write-on deck at
-[/decks/cooperative-games/main.pdf](/decks/cooperative-games/main.pdf): the
-seven coalition scores as boxes to fill in as the class calls them out, then the
-six orderings as a table of marginal contributions.
+[/decks/cooperative-games/main.pdf](/decks/cooperative-games/main.pdf): a
+single "While you play" slide with the rules of making the aid and voting; the
+seven coalition scores as boxes to fill in as the class calls them out; the six
+orderings as a table of marginal contributions; the Shapley value, stated for
+you to write in; who gained the most from the others; and a slide asking the room
+what makes a split fair, which leads to the four properties of the Shapley
+value.
 
 Every slide of the deck names the numbered section of the notes it is reading,
 and the last slide gathers them into one table, marks what is examinable and
-sets the reading for the next class. The rules of the activity sit on the slide
-that is up while the room plays, so a pair working alone is not going from
-memory.
+sets the reading for the next class. The "While you play" slide (slide 2)
+carries the rules: leave it up while the teams make their aids and walk the
+gallery.
 
 Run "The revision aid". The whole room plays at once in teams of three (about
 twenty teams in a class of sixty). In roughly twelve minutes each team makes a
@@ -51,10 +55,12 @@ the parts in combination, asking the class to score what is on show out of ten:
 These seven numbers are the worth of each coalition of the three students, and
 they are not additive: a picture on its own is a cryptic diagram, but beside the
 maths and a plain-English story it makes the topic click. Write them into the
-boxes on slide 2, each labelled with its \(v(\cdot)\), then fill the six
-orderings on slide 3: every cell is labelled with the subtraction it needs, so
-each one is read straight off slide 2. Slide 4 gives the Shapley value; hand out
-the bribentive in those shares.
+boxes on slide 3, each labelled with its \(v(\cdot)\), then fill the six
+orderings on slide 4: every cell is labelled with the subtraction it needs, so
+each one is read straight off slide 3. Slide 5 states the Shapley value and
+gives each student's share; hand out the bribentive in those shares. Slide 6
+asks who gained the most from the others, and slide 7 asks the room for
+properties a fair split should have.
 
 **Debrief.** The three parts are worth only a few points on their own, yet the
 whole aid scores ten, so most of the value comes from the parts reinforcing one
@@ -105,14 +111,24 @@ the exam page, where \(v(\{1\}) = 2\), \(v(\{2\}) = 1\), \(v(\{3\}) = 2\),
 | story, picture, maths | 6 | 2 | 2 |
 | **Average** | **4** | **5/2** | **7/2** |
 
-**The Shapley value** is therefore \((4, \; 5/2, \; 7/2)\). It adds to 10, the
-worth of the whole aid, which is efficiency.
+**The Shapley value** averages each column over the six orders, so the maths
+gets \(24/6 = 4\), the picture \(15/6 = 5/2\) and the story \(21/6 = 7/2\):
+\((4, \; 5/2, \; 7/2)\). It adds to 10, the worth of the whole aid, which is
+efficiency.
 
 **The synergy.** The three parts are worth \(2 + 1 + 2 = 5\) on their own, so
 half of the aid's value comes from the parts reinforcing one another. Each
 student is paid more than their part alone: the maths gains 2, and the picture
 and the story gain \(3/2\) each. The maths gains most because it combines best
 with the other two, not because it scores highest by itself.
+
+**What makes a split fair.** The four properties in the chapter are efficiency
+(the whole prize is shared out), the null player property (a part that adds
+nothing to any coalition gets nothing), symmetry (two parts that add the same to
+every coalition get the same) and additivity (for two prizes, each person's share
+of the total is the sum of their two shares). The room will suggest others, such
+as paying by effort or by score alone; steer towards these four, then note that
+the Shapley value is the only split with all of them.
 
 ## From the activity to the exam answer
 
