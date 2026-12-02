@@ -19,6 +19,91 @@
     \end{tikzpicture}}
 
 \newpage
+\slidehead{While you play}
+\notesref{18.2.1}{Cooperative Games: Definition: characteristic function game}
+
+\vspace*{\fill}
+
+\begin{center}
+\begin{tikzpicture}[xscale=0.95,
+    person/.style={circle, fill=#1, minimum size=0.75cm, inner sep=0pt},
+    role/.style={font=\normalsize\bfseries, text=#1},
+    act/.style={-{Stealth[length=2.2mm]}, line width=1pt, draw=#1},
+    flow/.style={-{Stealth[length=3mm]}, inkfaint, line width=1.6pt},
+    letter/.style={font=\large\bfseries, text=inkblue},
+    caption/.style={anchor=north, text width=6.8cm, align=center,
+                    font=\large, text=inktext,
+                    execute at begin node={\hyphenpenalty=10000\relax}}]
+  % Panel A: one team of three making one poster together. Each part's colour
+  % and tag say whose role it is.
+  \node[letter] at (-0.2,6.1) {A};
+  \draw[inkfaint, line width=0.9pt, fill=white, rounded corners=6pt]
+    (0.1,1.15) rectangle (1.3,4.25);
+  \foreach \y/\col in {3.6/inkblue, 2.7/inkteal, 1.8/inkmauve}{%
+    \node[person=\col] at (0.7,\y) {};}
+  \node[text=inkgrey, font=\normalsize] at (0.7,0.8) {one team};
+  \draw[flow] (1.4,2.7) -- (2.0,2.7);
+  \draw[inkfaint, line width=0.9pt, fill=white, rounded corners=3pt]
+    (2.1,0) rectangle (6.5,5.4);
+  \foreach \y in {1.8,3.6}{%
+    \draw[inkfaint, dashed, line width=0.8pt] (2.1,\y) -- (6.5,\y);}
+  \foreach \y/\col/\name in {5.15/inkblue/Theorist, 3.35/inkteal/Artist,
+                             1.55/inkmauve/Storyteller}{%
+    \node[role=\col, anchor=north west, font=\small\bfseries]
+      at (2.2,\y+0.1) {\name};}
+  \node[text=inkblue, font=\large] at (4.6,4.25)
+    {\(\phi_i = \tfrac{1}{N!}\sum_\pi \Delta_\pi(i)\)};
+  \draw[inkteal, line width=1.1pt]
+    (4.9,3.15) -- (4.2,2.55) (4.9,3.15) -- (5.6,2.55)
+    (4.2,2.55) -- (3.85,2.0) (4.2,2.55) -- (4.55,2.0)
+    (5.6,2.55) -- (5.25,2.0) (5.6,2.55) -- (5.95,2.0);
+  \foreach \x/\y in {4.9/3.15, 4.2/2.55, 5.6/2.55}{%
+    \fill[inkteal] (\x,\y) circle (0.08);}
+  \foreach \y/\len in {0.95/3.6, 0.6/3.1, 0.25/2.4}{%
+    \draw[inkmauve, line width=1.6pt, line cap=round] (2.5,\y) -- ++(\len,0);}
+  \node[caption] at (3.2,-0.4) {In threes, for twelve minutes: one team,
+    one poster, a part for each role.};
+
+  \draw[flow] (7.0,2.7) -- (8.2,2.7);
+
+  % Panel B: the gallery, one vote each, never for your own.
+  \node[letter] at (8.6,6.1) {B};
+  \foreach \x [count=\k] in {8.9,10.6,12.3,14.0}{%
+    \draw[inkfaint, line width=0.9pt, fill=white, rounded corners=2pt]
+      (\x,2.8) rectangle ++(1.3,2.0);
+    \fill[inkblue, opacity=0.35] (\x+0.15,4.25) rectangle ++(1.0,0.4);
+    \fill[inkteal, opacity=0.35] (\x+0.15,3.6) rectangle ++(1.0,0.4);
+    \fill[inkmauve, opacity=0.35] (\x+0.15,2.95) rectangle ++(1.0,0.4);}
+  \draw[inkred, line width=1.4pt, rounded corners=2pt]
+    (10.5,2.7) rectangle ++(1.5,2.2);
+  \foreach \x/\col/\target in {9.0/inkblue/11.0, 10.1/inkteal/11.25,
+                               11.2/inkmauve/11.5, 12.3/inkblue/12.95,
+                               13.4/inkteal/14.4, 14.5/inkmauve/14.9}{%
+    \node[person=\col] (v) at (\x,0.9) {};
+    \draw[act=\col] (v.north) -- (\target,2.75);}
+  \node[caption] at (11.7,-0.4) {Walk the gallery and vote once, for the aid you
+    would revise from. Not your own.};
+
+  \draw[flow] (15.6,2.7) -- (16.8,2.7);
+
+  % Panel C: the winning aid, covered and revealed a part at a time.
+  \node[letter] at (17.2,6.1) {C};
+  \draw[inkred, line width=1.4pt, fill=white, rounded corners=3pt]
+    (17.5,0) rectangle (20.7,5.4);
+  \fill[inkblue, opacity=0.35] (17.75,3.75) rectangle (20.45,5.15);
+  \fill[inkmauve, opacity=0.35] (17.75,0.25) rectangle (20.45,1.65);
+  \fill[inkgrey] (17.75,2.0) rectangle (20.45,3.4);
+  \node[text=white, font=\large\bfseries] at (19.1,2.7) {covered};
+  \node[anchor=west, font=\Large] at (21.0,2.7)
+    {\blank[1.3]\,\(/\,10\)};
+  \node[caption] at (20.1,-0.4) {I cover parts of the winning aid; you score
+    what is on show. The team splits the bribentive.};
+\end{tikzpicture}
+\end{center}
+
+\vspace*{\fill}
+
+\newpage
 \slidehead{Score the parts, not the people}
 \notesref{18.2.1}{Cooperative Games: Definition: characteristic function game}
 
@@ -54,14 +139,10 @@ is on show out of ten.}
 \(v\), writing \(v(MP)\) for \(v(\{M, P\})\). Anchor the whole aid at ten and
 judge the rest against it.}
 
-\vspace{0.4cm}
-
-\playrules{In threes, for twelve minutes: the Theorist writes the maths, the Artist
-  draws the picture, the Storyteller tells the story. One poster, three clearly
-  separated parts. Then everybody votes once, for any aid but their own.}
 \newpage
 \slidehead{Six ways the aid could have come together}
-\notesref{18.2.10}{Cooperative Games: Definition: Marginal Contribution}
+\notesref{18.2.9, 18.2.10}{Cooperative Games: Predecessors, Marginal
+  Contribution}
 
 \vspace{0.15cm}
 
@@ -86,14 +167,28 @@ judge the rest against it.}
         at (\col+1.9,-1.12*\row) {\(\lab\)};}}
   \draw[inkfaint, line width=0.7pt] (0,-7.5) -- (22.2,-7.5);
   \node[anchor=west, font=\normalsize\bfseries] at (0,-8.2) {Average};
-  \foreach \value/\col in {{\tfrac{24}{6} = 4}/6.0, {\tfrac{5}{2}}/11.4,
-                           {\tfrac{7}{2}}/16.8}{%
+  % The answer build shows the sum over the six orders, as a reminder of how
+  % the average is taken.
+  \foreach \value/\col in {{\tfrac{24}{6} = 4}/6.0,
+                           {\tfrac{15}{6} = \tfrac{5}{2}}/11.4,
+                           {\tfrac{21}{6} = \tfrac{7}{2}}/16.8}{%
     \node[anchor=west] at (\col,-8.2) {\answerblank[3]{\(\value\)}};}
 \end{tikzpicture}
 
 \newpage
 \slidehead{The Shapley value}
-\notesref{18.2.11}{Cooperative Games: Definition: Shapley Value}
+\notesref{18.2.5, 18.2.11}{Cooperative Games: Efficiency, Shapley Value}
+
+\vspace*{\fill}
+
+\begin{center}
+\tikz\node[draw=inkteal, line width=1pt, rounded corners=4pt, fill=white,
+  text width=19cm, inner sep=0.6cm, align=left, text=inktext, font=\Large]{%
+  {\bfseries\color{inkteal} Definition.} The Shapley value of player \(i\) is
+  their marginal contribution averaged over all \answerblank[2.4]{\(N! = 6\)}
+  orders: \(\phi_i(G) =\)
+  \answerblank[4.4]{\(\tfrac{1}{N!}\sum_{\pi \in \Pi_n} \Delta_\pi^G(i)\)}.};
+\end{center}
 
 \vspace{1cm}
 
@@ -103,23 +198,25 @@ judge the rest against it.}
  Story \answerblank[2.4]{\(7/2\)}}
 \end{center}
 
-\vspace{1.4cm}
+\vspace{1cm}
 
 {\large They should add to \answerblank[1.8]{\(10\)}, which is the whole
 value of the aid. That property is called \answerrule[4.5cm]{efficiency}.}
 
-\vspace{1.4cm}
+\vspace*{\fill}
+
+\newpage
+\slidehead{Who gained the most from the others?}
+\notesref{18.2.11}{Cooperative Games: Definition: Shapley Value}
+
+\vspace{0.8cm}
 
 {\large The three parts on their own are worth \answerblank[1.6]{\(2\)} $+$
 \answerblank[1.6]{\(1\)} $+$ \answerblank[1.6]{\(2\)} $=$
 \answerblank[1.8]{\(5\)}, so \answerblank[1.8]{\(5\)} of the aid's value
 came from the parts \answerrule[5cm]{working together}.}
 
-\newpage
-\slidehead{Who gained the most from the others?}
-\notesref{18.2.5}{Cooperative Games: Definition: Efficiency}
-
-\vspace{0.8cm}
+\vspace{1cm}
 
 {\large For each person, how much more did the Shapley value give them than
 their part was worth alone?}
@@ -137,6 +234,29 @@ their part was worth alone?}
 {\large The part that gains most is the one that
 \answerrule[6cm]{combines best}, not the one that is best on its own.}
 
+\newpage
+\slidehead{What makes a split fair?}
+\notesref{18.2.5 to 18.2.8}{Cooperative Games: Efficiency, Null Player, Symmetry,
+  Additivity}
+
+\vspace{0.4cm}
+
+{\Large Suggest a property that any fair way of splitting the prize should have.}
+
+\vspace{0.5cm}
+
+\begin{center}
+\answerspace{22.6}{7.2}{%
+  \textbf{Efficiency:} the whole prize is shared out,
+  \(\phi_M + \phi_P + \phi_S = v(MPS)\).\\[0.4em]
+  \textbf{Null player:} a part that adds nothing to any coalition gets
+  nothing.\\[0.4em]
+  \textbf{Symmetry:} two parts that add the same to every coalition get the
+  same.\\[0.4em]
+  \textbf{Additivity:} for two prizes, each person's share of the total is the
+  sum of their two shares.\\[0.8em]
+  The Shapley value is the only split with all four.}
+\end{center}
 
 \newpage
 \slidehead{The same thing, as an exam answer}
