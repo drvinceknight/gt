@@ -42,16 +42,50 @@ two-thirds of the room playing Dig.
 
 **(e) ESS.** [6]
 
-Yes, \(x = \tfrac{2}{3}\) is an ESS. It is an interior stable population to which
-the dynamics return: from part (d), \(\dot{x} > 0\) for \(x < \tfrac{2}{3}\) and
-\(\dot{x} < 0\) for \(x > \tfrac{2}{3}\), so the population returns to it after any
-small perturbation. Equivalently, by the invasion condition, at \(x = \tfrac{2}{3}\)
-the two strategies are equally fit (\(f_D = f_S\)). A small invasion that raises
-\(x\) above \(\tfrac{2}{3}\) makes \(f_D - f_S = 2 - 3x < 0\), so the now more
-numerous Dig type earns less and is selected against; an invasion that lowers
-\(x\) makes \(f_D > f_S\) and Dig recovers. Either way the invading mix earns a
-lower fitness than the resident, so it cannot spread: \(x = \tfrac{2}{3}\) is
-evolutionarily stable.
+The characterisation of ESS in two-player games says that \(\sigma^*\) is an
+ESS if and only if, for every \(\sigma \ne \sigma^*\), either
+\(f(\sigma^*, \sigma^*) > f(\sigma, \sigma^*)\), or
+\(f(\sigma^*, \sigma^*) = f(\sigma, \sigma^*)\) and
+\(f(\sigma^*, \sigma) > f(\sigma, \sigma)\). [2]
+
+Against \(\sigma^* = (\tfrac{2}{3}, \tfrac{1}{3})\) both pure strategies earn the
+same:
+
+\[
+A \sigma^* = \begin{pmatrix} 3 \cdot \tfrac{2}{3} + 2 \cdot \tfrac{1}{3} \\
+4 \cdot \tfrac{2}{3} + 0 \cdot \tfrac{1}{3} \end{pmatrix}
+= \begin{pmatrix} \tfrac{8}{3} \\ \tfrac{8}{3} \end{pmatrix},
+\]
+
+so \(f(\sigma, \sigma^*) = \tfrac{8}{3} = f(\sigma^*, \sigma^*)\) for every
+\(\sigma\). The first condition fails, and we check the second. [1]
+
+Let \(\sigma = (\omega, 1 - \omega)\). Then
+\(A \sigma = (\omega + 2, \; 4\omega)\), which gives
+
+\[
+f(\sigma^*, \sigma) = \tfrac{2}{3}(\omega + 2) + \tfrac{1}{3} \cdot 4\omega
+= 2\omega + \tfrac{4}{3},
+\qquad
+f(\sigma, \sigma) = \omega(\omega + 2) + (1 - \omega) \cdot 4\omega
+= 6\omega - 3\omega^2.
+\]
+
+Subtracting,
+
+\[
+f(\sigma^*, \sigma) - f(\sigma, \sigma) = 3\omega^2 - 4\omega + \tfrac{4}{3}
+= 3\left(\omega - \tfrac{2}{3}\right)^2 > 0
+\quad \text{for } \omega \ne \tfrac{2}{3}.
+\]
+
+[2]
+
+The second condition holds for every \(\sigma \ne \sigma^*\), so
+\(\sigma^* = (\tfrac{2}{3}, \tfrac{1}{3})\) is an ESS. In words: a mutant earns
+exactly what the residents earn against the residents, but does strictly worse
+against its own kind, so a small invading group cannot spread. This agrees with
+part (d), where the dynamics return to \(x = \tfrac{2}{3}\). [1]
 
 ## Question 2 [25 marks]
 
@@ -93,10 +127,29 @@ Examining the sign of \(\dot{x} = x(1 - x)(2x - 1)\):
 - Near \(x = 1\): \(\dot{x} > 0\) for \(x\) just below \(1\), so the population
   returns to \(1\); it is approached.
 
-The stable populations \(x = 0\) (everyone drives right) and \(x = 1\) (everyone
-drives left) are approached and are the evolutionarily stable strategies; the
-mixed population \(x = \tfrac{1}{2}\) is a stable population in the sense
-\(\dot{x} = 0\) but is repelling, so it is not an ESS.
+So \(x = 0\) and \(x = 1\) are approached and \(x = \tfrac{1}{2}\) is not. [3]
+
+For the ESS question we use the characterisation of ESS in two-player games,
+with \(A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}\). Note that
+\(A x = (1 + x, \; 2 - x)\) recovers the fitness functions \(f_L\) and \(f_R\).
+
+- \(x = 1\), everyone drives left, \(\sigma^* = L\): \(f(L, L) = 2\) and
+  \(f(R, L) = 1\), so \(f(\sigma^*, \sigma^*) > f(\sigma, \sigma^*)\) for every
+  \(\sigma \ne L\), since any such \(\sigma\) puts weight on \(R\). The first
+  condition holds, so \(L\) is an ESS. [2]
+- \(x = 0\), everyone drives right: by the same argument with the roles of
+  \(L\) and \(R\) swapped, \(R\) is an ESS. [1]
+- \(x = \tfrac{1}{2}\), \(\sigma^* = (\tfrac{1}{2}, \tfrac{1}{2})\): here
+  \(A \sigma^* = (\tfrac{3}{2}, \tfrac{3}{2})\), so every \(\sigma\) earns the same
+  against \(\sigma^*\) and the first condition fails. With
+  \(\sigma = (\omega, 1 - \omega)\),
+  \(f(\sigma^*, \sigma) = \tfrac{3}{2}\) and
+  \(f(\sigma, \sigma) = 2\omega^2 + 2\omega(1 - \omega) + 2(1 - \omega)^2
+  = 2\omega^2 - 2\omega + 2\), so
+  \(f(\sigma^*, \sigma) - f(\sigma, \sigma) = -2(\omega - \tfrac{1}{2})^2 < 0\)
+  for \(\omega \ne \tfrac{1}{2}\). The second condition fails, so the mixed population is not an ESS. [2]
+
+The two ESS are exactly the two populations the dynamics approach.
 
 **(b)(v) Two stable populations.** [2]
 
@@ -284,9 +337,11 @@ runs the implication backwards: an evolutionarily stable strategy is
 asymptotically stable under the replicator dynamics, but a stable population
 need not be an ESS: the interior population of the Rock-Paper-Scissors game
 in Question 3 is stable (trajectories stay nearby) yet is not an ESS. So
-stability alone cannot certify an ESS, and the question explicitly asks for
-the invasion argument: at \(x^{*} = \tfrac{2}{3}\) a small invading group of
-either pure strategy earns strictly less than the resident mixture, which is
-what makes \(x^{*}\) evolutionarily stable. An examiner gives method marks
-for \(x^{*}\) and withholds the rest: a right answer justified by a false
-theorem is not a right answer. A fair mark is [3] of [6].
+stability alone cannot certify an ESS. The question also names the method, the
+characterisation of ESS in two-player games, and the transcript checks neither
+of its conditions. The solution above does: \(f(\sigma, \sigma^*) =
+f(\sigma^*, \sigma^*)\) for every \(\sigma\), so the first condition fails, and
+\(f(\sigma^*, \sigma) - f(\sigma, \sigma) = 3(\omega - \tfrac{2}{3})^2 > 0\), so
+the second holds. An examiner gives method marks for \(x^{*}\) and withholds
+the rest: a right answer justified by a false theorem is not a right answer. A
+fair mark is [3] of [6].

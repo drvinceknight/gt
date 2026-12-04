@@ -111,9 +111,11 @@ method on this equation.
 \(2/3 < x < 1\) they give \(\dot{x} < 0\). So from any interior start the
 population moves to \(x = 2/3\).
 
-**Is it an ESS?** Yes. It is stable under the dynamics, and a small group of
-Stayers invading a population at \(x = 2/3\) earns less than the residents, so
-they cannot spread. Contrast Rock-Paper-Scissors, whose interior equilibrium is
+**Is it an ESS?** Yes. A small group of Stayers invading a population at
+\(x = 2/3\) earns less than the residents, so they cannot spread. Question 1(e)
+makes this precise with the characterisation of ESS in two-player games: every
+strategy earns \(8/3\) against \((2/3, 1/3)\), and
+\(f(\sigma^*, \sigma) - f(\sigma, \sigma) = 3(\omega - 2/3)^2 > 0\). Contrast Rock-Paper-Scissors, whose interior equilibrium is
 not an ESS: the same dynamics cycle around it instead of settling.
 
 ## From the activity to the exam answer

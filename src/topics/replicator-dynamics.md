@@ -36,10 +36,10 @@ factors. [7]
 dynamics approach from any interior start, and relate this to where the class
 settled. [6]
 
-(e) Determine whether the interior stable population is an evolutionarily stable
-strategy, justifying your answer both from the stability of the population and
-from the requirement that a small invading group of the other strategy must earn
-a lower fitness than the residents. [6]
+(e) Use the characterisation of evolutionarily stable strategies in two-player
+games to show that the interior stable population,
+\(\sigma^* = (\tfrac{2}{3}, \tfrac{1}{3})\), is an evolutionarily stable
+strategy. [6]
 
 ### Question 2
 
@@ -57,8 +57,11 @@ proportion driving on the left, the fitness functions are \(f_L(x) = 1 + x\) and
    (iii) Obtain all stable populations. [4]
 
    (iv) By examining the sign of \(\dot{x}\) near each stable population,
-   determine which are approached by the dynamics, and state which are
-   evolutionarily stable strategies. [8]
+   determine which are approached by the dynamics. The fitness functions come
+   from the symmetric game with payoff matrix
+   \(A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}\); use the
+   characterisation of evolutionarily stable strategies in two-player games to
+   determine which stable populations are evolutionarily stable. [8]
 
    (v) This game has two stable populations, everyone driving left and everyone
    driving right. Explain what determines which side everyone ends up driving on,
