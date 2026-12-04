@@ -85,16 +85,41 @@ start the dynamics therefore approach <span class="arithmatex">\(x = \tfrac{2}{3
 <span class="arithmatex">\(x = 1\)</span> are repelling. This is exactly where the class settled: about
 two-thirds of the room playing Dig.</p>
 <p><strong>(e) ESS.</strong> [6]</p>
-<p>Yes, <span class="arithmatex">\(x = \tfrac{2}{3}\)</span> is an ESS. It is an interior stable population to which
-the dynamics return: from part (d), <span class="arithmatex">\(\dot{x} &gt; 0\)</span> for <span class="arithmatex">\(x &lt; \tfrac{2}{3}\)</span> and
-<span class="arithmatex">\(\dot{x} &lt; 0\)</span> for <span class="arithmatex">\(x &gt; \tfrac{2}{3}\)</span>, so the population returns to it after any
-small perturbation. Equivalently, by the invasion condition, at <span class="arithmatex">\(x = \tfrac{2}{3}\)</span>
-the two strategies are equally fit (<span class="arithmatex">\(f_D = f_S\)</span>). A small invasion that raises
-<span class="arithmatex">\(x\)</span> above <span class="arithmatex">\(\tfrac{2}{3}\)</span> makes <span class="arithmatex">\(f_D - f_S = 2 - 3x &lt; 0\)</span>, so the now more
-numerous Dig type earns less and is selected against; an invasion that lowers
-<span class="arithmatex">\(x\)</span> makes <span class="arithmatex">\(f_D &gt; f_S\)</span> and Dig recovers. Either way the invading mix earns a
-lower fitness than the resident, so it cannot spread: <span class="arithmatex">\(x = \tfrac{2}{3}\)</span> is
-evolutionarily stable.</p>
+<p>The characterisation of ESS in two-player games says that <span class="arithmatex">\(\sigma^*\)</span> is an
+ESS if and only if, for every <span class="arithmatex">\(\sigma \ne \sigma^*\)</span>, either
+<span class="arithmatex">\(f(\sigma^*, \sigma^*) &gt; f(\sigma, \sigma^*)\)</span>, or
+<span class="arithmatex">\(f(\sigma^*, \sigma^*) = f(\sigma, \sigma^*)\)</span> and
+<span class="arithmatex">\(f(\sigma^*, \sigma) &gt; f(\sigma, \sigma)\)</span>. [2]</p>
+<p>Against <span class="arithmatex">\(\sigma^* = (\tfrac{2}{3}, \tfrac{1}{3})\)</span> both pure strategies earn the
+same:</p>
+<div class="arithmatex">\[
+A \sigma^* = \begin{pmatrix} 3 \cdot \tfrac{2}{3} + 2 \cdot \tfrac{1}{3} \\
+4 \cdot \tfrac{2}{3} + 0 \cdot \tfrac{1}{3} \end{pmatrix}
+= \begin{pmatrix} \tfrac{8}{3} \\ \tfrac{8}{3} \end{pmatrix},
+\]</div>
+<p>so <span class="arithmatex">\(f(\sigma, \sigma^*) = \tfrac{8}{3} = f(\sigma^*, \sigma^*)\)</span> for every
+<span class="arithmatex">\(\sigma\)</span>. The first condition fails, and we check the second. [1]</p>
+<p>Let <span class="arithmatex">\(\sigma = (\omega, 1 - \omega)\)</span>. Then
+<span class="arithmatex">\(A \sigma = (\omega + 2, \; 4\omega)\)</span>, which gives</p>
+<div class="arithmatex">\[
+f(\sigma^*, \sigma) = \tfrac{2}{3}(\omega + 2) + \tfrac{1}{3} \cdot 4\omega
+= 2\omega + \tfrac{4}{3},
+\qquad
+f(\sigma, \sigma) = \omega(\omega + 2) + (1 - \omega) \cdot 4\omega
+= 6\omega - 3\omega^2.
+\]</div>
+<p>Subtracting,</p>
+<div class="arithmatex">\[
+f(\sigma^*, \sigma) - f(\sigma, \sigma) = 3\omega^2 - 4\omega + \tfrac{4}{3}
+= 3\left(\omega - \tfrac{2}{3}\right)^2 &gt; 0
+\quad \text{for } \omega \ne \tfrac{2}{3}.
+\]</div>
+<p>[2]</p>
+<p>The second condition holds for every <span class="arithmatex">\(\sigma \ne \sigma^*\)</span>, so
+<span class="arithmatex">\(\sigma^* = (\tfrac{2}{3}, \tfrac{1}{3})\)</span> is an ESS. In words: a mutant earns
+exactly what the residents earn against the residents, but does strictly worse
+against its own kind, so a small invading group cannot spread. This agrees with
+part (d), where the dynamics return to <span class="arithmatex">\(x = \tfrac{2}{3}\)</span>. [1]</p>
 <h2 id="question-2-25-marks">Question 2 [25 marks]</h2>
 <p><a href="https://www.youtube.com/watch?v=LggkzNQZiXk">YouTube video</a></p>
 <p><strong>(a) Replicator equation.</strong> (Bookwork.) [3]</p>
@@ -124,10 +149,28 @@ majority lowers the chance of a collision.</p>
 <li>Near <span class="arithmatex">\(x = 1\)</span>: <span class="arithmatex">\(\dot{x} &gt; 0\)</span> for <span class="arithmatex">\(x\)</span> just below <span class="arithmatex">\(1\)</span>, so the population
   returns to <span class="arithmatex">\(1\)</span>; it is approached.</li>
 </ul>
-<p>The stable populations <span class="arithmatex">\(x = 0\)</span> (everyone drives right) and <span class="arithmatex">\(x = 1\)</span> (everyone
-drives left) are approached and are the evolutionarily stable strategies; the
-mixed population <span class="arithmatex">\(x = \tfrac{1}{2}\)</span> is a stable population in the sense
-<span class="arithmatex">\(\dot{x} = 0\)</span> but is repelling, so it is not an ESS.</p>
+<p>So <span class="arithmatex">\(x = 0\)</span> and <span class="arithmatex">\(x = 1\)</span> are approached and <span class="arithmatex">\(x = \tfrac{1}{2}\)</span> is not. [3]</p>
+<p>For the ESS question we use the characterisation of ESS in two-player games,
+with <span class="arithmatex">\(A = \begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 2 \end{pmatrix}\)</span>. Note that
+<span class="arithmatex">\(A x = (1 + x, \; 2 - x)\)</span> recovers the fitness functions <span class="arithmatex">\(f_L\)</span> and <span class="arithmatex">\(f_R\)</span>.</p>
+<ul>
+<li><span class="arithmatex">\(x = 1\)</span>, everyone drives left, <span class="arithmatex">\(\sigma^* = L\)</span>: <span class="arithmatex">\(f(L, L) = 2\)</span> and
+  <span class="arithmatex">\(f(R, L) = 1\)</span>, so <span class="arithmatex">\(f(\sigma^*, \sigma^*) &gt; f(\sigma, \sigma^*)\)</span> for every
+  <span class="arithmatex">\(\sigma \ne L\)</span>, since any such <span class="arithmatex">\(\sigma\)</span> puts weight on <span class="arithmatex">\(R\)</span>. The first
+  condition holds, so <span class="arithmatex">\(L\)</span> is an ESS. [2]</li>
+<li><span class="arithmatex">\(x = 0\)</span>, everyone drives right: by the same argument with the roles of
+  <span class="arithmatex">\(L\)</span> and <span class="arithmatex">\(R\)</span> swapped, <span class="arithmatex">\(R\)</span> is an ESS. [1]</li>
+<li><span class="arithmatex">\(x = \tfrac{1}{2}\)</span>, <span class="arithmatex">\(\sigma^* = (\tfrac{1}{2}, \tfrac{1}{2})\)</span>: here
+  <span class="arithmatex">\(A \sigma^* = (\tfrac{3}{2}, \tfrac{3}{2})\)</span>, so every <span class="arithmatex">\(\sigma\)</span> earns the same
+  against <span class="arithmatex">\(\sigma^*\)</span> and the first condition fails. With
+  <span class="arithmatex">\(\sigma = (\omega, 1 - \omega)\)</span>,
+  <span class="arithmatex">\(f(\sigma^*, \sigma) = \tfrac{3}{2}\)</span> and
+  <span class="arithmatex">\(f(\sigma, \sigma) = 2\omega^2 + 2\omega(1 - \omega) + 2(1 - \omega)^2
+  = 2\omega^2 - 2\omega + 2\)</span>, so
+  <span class="arithmatex">\(f(\sigma^*, \sigma) - f(\sigma, \sigma) = -2(\omega - \tfrac{1}{2})^2 &lt; 0\)</span>
+  for <span class="arithmatex">\(\omega \ne \tfrac{1}{2}\)</span>. The second condition fails, so the mixed population is not an ESS. [2]</li>
+</ul>
+<p>The two ESS are exactly the two populations the dynamics approach.</p>
 <p><strong>(b)(v) Two stable populations.</strong> [2]</p>
 <p>The game has two stable populations the dynamics can settle on, <span class="arithmatex">\(x = 0\)</span> and
 <span class="arithmatex">\(x = 1\)</span>, separated by the unstable population <span class="arithmatex">\(x = \tfrac{1}{2}\)</span>. Which side
@@ -271,12 +314,14 @@ runs the implication backwards: an evolutionarily stable strategy is
 asymptotically stable under the replicator dynamics, but a stable population
 need not be an ESS: the interior population of the Rock-Paper-Scissors game
 in Question 3 is stable (trajectories stay nearby) yet is not an ESS. So
-stability alone cannot certify an ESS, and the question explicitly asks for
-the invasion argument: at <span class="arithmatex">\(x^{*} = \tfrac{2}{3}\)</span> a small invading group of
-either pure strategy earns strictly less than the resident mixture, which is
-what makes <span class="arithmatex">\(x^{*}\)</span> evolutionarily stable. An examiner gives method marks
-for <span class="arithmatex">\(x^{*}\)</span> and withholds the rest: a right answer justified by a false
-theorem is not a right answer. A fair mark is [3] of [6].</p>
+stability alone cannot certify an ESS. The question also names the method, the
+characterisation of ESS in two-player games, and the transcript checks neither
+of its conditions. The solution above does: <span class="arithmatex">\(f(\sigma, \sigma^*) =
+f(\sigma^*, \sigma^*)\)</span> for every <span class="arithmatex">\(\sigma\)</span>, so the first condition fails, and
+<span class="arithmatex">\(f(\sigma^*, \sigma) - f(\sigma, \sigma) = 3(\omega - \tfrac{2}{3})^2 &gt; 0\)</span>, so
+the second holds. An examiner gives method marks for <span class="arithmatex">\(x^{*}\)</span> and withholds
+the rest: a right answer justified by a false theorem is not a right answer. A
+fair mark is [3] of [6].</p>
 
 
   </div>
