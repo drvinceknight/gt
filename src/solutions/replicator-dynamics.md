@@ -151,13 +151,14 @@ with \(A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}\). Note that
 
 The two ESS are exactly the two populations the dynamics approach.
 
-**(b)(v) Two stable populations.** [2]
+**(b)(v) Which convention wins.** [2]
 
-The game has two stable populations the dynamics can settle on, \(x = 0\) and
-\(x = 1\), separated by the unstable population \(x = \tfrac{1}{2}\). Which side
-everyone ends up on is determined by history: whichever side starts in the
-majority is reinforced and takes over. Because \(x = \tfrac{1}{2}\) is unstable,
-any tiny imbalance grows, so the symmetric mixed population is never observed: a
+The game has three stable populations, but the dynamics only settle on the two
+evolutionarily stable ones, \(x = 0\) and \(x = 1\). These are separated by the
+mixed stable population \(x = \tfrac{1}{2}\), which the dynamics move away from.
+Which side everyone ends up on is determined by history: whichever side starts
+in the majority is reinforced and takes over. Because \(x = \tfrac{1}{2}\) is
+repelling, any tiny imbalance grows, so the symmetric mixed population is never observed: a
 population settles on a single convention, all driving left or all driving
 right.
 

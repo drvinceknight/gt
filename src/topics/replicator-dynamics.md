@@ -63,9 +63,10 @@ proportion driving on the left, the fitness functions are \(f_L(x) = 1 + x\) and
    characterisation of evolutionarily stable strategies in two-player games to
    determine which stable populations are evolutionarily stable. [8]
 
-   (v) This game has two stable populations, everyone driving left and everyone
-   driving right. Explain what determines which side everyone ends up driving on,
-   and why the symmetric mixed population is never observed in practice. [2]
+   (v) This game has three stable populations, of which two are evolutionarily
+   stable: everyone driving left and everyone driving right. Explain what
+   determines which side everyone ends up driving on, and why the symmetric mixed
+   population is never observed in practice. [2]
 
 ### Question 3
 
